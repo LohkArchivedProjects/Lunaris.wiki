@@ -1,7 +1,8 @@
 # Handling/Initializer
 
 *This is a simple way to initialize the Allegro library (right now).*<br>
-*This way you can call them and if I change the core, the functions still the same.*<br>
+*This way you can call them and if I change the core, the functions still the same.*
+
 ***By default they're all initialized before main() automatically**. You can disable this by defining `LSW_NO_PRELOAD`, but there's no reason to do that (really). If you want custom setup, **define `LSW_NO_PRELOAD`** then call all `init_*` stuff just to be sure.*
 
 <hr>
