@@ -1,4 +1,4 @@
-* _Macros
+* [_Macros](https://github.com/Lohkdesgds/LSW/wiki/_Macros-system_work.h)
 * Handling
   * Abort
   * Initialize
