@@ -6,7 +6,7 @@
 
 ### *Modules*
 * [**_Macros**](https://github.com/Lohkdesgds/LSW/wiki/_Macros-system_work.h)
-* [**Handling**](https://github.com/Lohkdesgds/LSW/wiki/Handling)
+* [**Handling**](https://github.com/Lohkdesgds/LSW/wiki/Handling-)
 * **Tools**
 * **Interface**
 * **Work**
