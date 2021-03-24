@@ -6,6 +6,6 @@
 <hr>
 
 ### *Included:*
-* **Abort**
+* [**Abort**](https://github.com/Lohkdesgds/LSW/wiki/Handing-Abort)
 * **Initializer**
 * **Path**
