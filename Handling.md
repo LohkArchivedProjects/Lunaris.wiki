@@ -7,5 +7,5 @@
 
 ### *Included:*
 * [**Abort**](https://github.com/Lohkdesgds/LSW/wiki/Handling-Abort)
-* [**Initializer**](https://github.com/Lohkdesgds/LSW/wiki/Handing-Initializer)
+* [**Initializer**](https://github.com/Lohkdesgds/LSW/wiki/Handling-Initializer)
 * **Path**
