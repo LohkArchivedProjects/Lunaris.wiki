@@ -1,7 +1,7 @@
 * [_Macros](https://github.com/Lohkdesgds/LSW/wiki/_Macros-system_work.h)
 * [Handling](https://github.com/Lohkdesgds/LSW/wiki/Handling)
   * [Abort](https://github.com/Lohkdesgds/LSW/wiki/Handling-Abort)
-  * [Initialize](https://github.com/Lohkdesgds/LSW/wiki/Handing-Initializer)
+  * [Initialize](https://github.com/Lohkdesgds/LSW/wiki/Handling-Initializer)
   * Paths
 * Tools
   * AdvancedShared
