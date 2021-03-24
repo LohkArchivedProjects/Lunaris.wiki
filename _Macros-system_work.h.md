@@ -1,7 +1,6 @@
 # _Macros/system_work.h
 
-*This header is mainly used to define if the system is X64 or X86 (64 bit or 32 bit).*
-
+*This header is mainly used to define if the system is X64 or X86 (64 bit or 32 bit).*<br>
 *You can use this and check for:*
 
 * **`LSW_X64`**
