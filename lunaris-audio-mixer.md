@@ -16,3 +16,22 @@
 
 ### ⇨ Examples
 
+##### Simple one file music player (without error checks)
+```cpp
+Lunaris::voice audio;
+audio.create();
+
+Lunaris::mixer mixing;
+mixing.create();
+mixing.attach_to(audio);
+
+Lunaris::track mytrack;
+Lunaris::sample mysample;
+
+mysample.load("fancy_music.ogg");
+
+mytrack.load(mysample);
+mytrack.attach_to(mixing);
+mytrack.set_gain(0.3f);
+mytrack.play();
+```
