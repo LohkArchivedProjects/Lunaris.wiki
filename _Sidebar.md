@@ -1,9 +1,9 @@
 * Lunaris (rebrand & dev)
   * Audio
-    * mixer
-    * sample
-    * track
-    * voice
+    * [mixer](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-mixer)
+    * [sample](#)
+    * [track](#)
+    * [voice](#)
   * Events
     * generic_event_handle
     * keyboard
