@@ -6,9 +6,11 @@
 
 ### ⇨ Interface
 
-* [`load(const std::string&) : bool`](# "Loads a file with that path. If successful, returns true.")
-* [`destroy() : void`](# "Destroy file sample. (Be sure no track is playing this sample before destroying it, or it'll be undefined behaviour.")
-* [`exists() : bool`](# "Checks if something is loaded. True if yes.")
+| Function | About |
+|---|---|
+| `load(const std::string&) : bool` | Loads a file with that path. If successful, returns true.
+| `destroy() : void` | Destroy file sample. (Be sure no track is playing this sample before destroying it, or it'll be undefined behaviour)
+| `exists() : bool` | Checks if something is loaded. True if yes.
 
 ### ⇨ Examples
 
