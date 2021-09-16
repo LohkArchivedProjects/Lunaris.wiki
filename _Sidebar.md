@@ -1,7 +1,7 @@
 * Lunaris (rebrand & dev)
   * Audio
     * [mixer](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-mixer)
-    * [sample](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-mixer)
+    * [sample](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-sample)
     * [track](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-track)
     * [voice](#)
   * Events
