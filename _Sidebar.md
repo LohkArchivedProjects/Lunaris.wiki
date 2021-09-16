@@ -3,7 +3,7 @@
     * [mixer](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-mixer)
     * [sample](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-sample)
     * [track](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-track)
-    * [voice](#)
+    * [voice](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-voice)
   * Events
     * generic_event_handle
     * keyboard
