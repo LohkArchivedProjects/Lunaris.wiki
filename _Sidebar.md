@@ -5,7 +5,7 @@
     * [track](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-track)
     * [voice](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-voice)
   * Events
-    * generic_event_handle
+    * [generic_event_handle](https://github.com/Lohkdesgds/LSW/wiki/lunaris-events-generic_event_handler)
     * keyboard
     * keys
     * mouse
