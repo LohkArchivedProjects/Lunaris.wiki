@@ -6,7 +6,7 @@
     * [voice](https://github.com/Lohkdesgds/LSW/wiki/lunaris-audio-voice)
   * Events
     * [generic_event_handle](https://github.com/Lohkdesgds/LSW/wiki/lunaris-events-generic_event_handler)
-    * keyboard
+    * [keyboard](https://github.com/Lohkdesgds/LSW/wiki/lunaris-events-keyboard)
     * keys
     * mouse
     * shared_start
